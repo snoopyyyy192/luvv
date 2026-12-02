@@ -1,174 +1,129 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f4f1">
-<title>Birthday Letter ♡</title>
+<title>Happy Birthday Sayang ❤️</title>
 <style>
-:root{
-  --paper:#f5f4f1; --white:#fff; --ink:#454541; --muted:#898982;
-  --line:#e7e5df; --beige:#ded8ce; --serif:Georgia,"Times New Roman",serif;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif;font-weight:300;line-height:1.8}
-button{font:inherit}
-.wrap{width:min(760px,calc(100% - 36px));margin:auto}
-section{padding:82px 0;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);text-align:center}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.25}
-h1{font-size:clamp(42px,9vw,76px);margin:16px 0}
-h2{font-size:clamp(32px,6vw,46px);text-align:center;margin:8px 0 18px}
-h3{font-size:25px}
-p{color:#686861}
-.center{text-align:center}
-.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:60px 18px;background:radial-gradient(ellipse at 50% 35%,#fff 0,#f5f4f1 68%)}
-.hero-inner{max-width:650px}
-.hero p{max-width:440px;margin:0 auto 28px}
-.heart{font-size:22px;color:#b7aaa0}
-.btn{display:inline-block;border:1px solid #bdb8af;background:transparent;color:var(--ink);padding:12px 25px;border-radius:99px;letter-spacing:1px;font-size:11px;text-transform:uppercase;cursor:pointer;transition:.25s}
-.btn:hover{background:var(--ink);color:white;border-color:var(--ink)}
-.note{font-family:var(--serif);font-style:italic;color:#89847d}
-.intro{max-width:590px;margin:28px auto;text-align:center}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:32px}
-.photo{aspect-ratio:4/5;background:#e8e5df;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;position:relative}
-.photo img{width:100%;height:100%;object-fit:cover}
-.photo span{font-size:12px;color:#817d75;text-align:center;padding:15px}
-.caption{text-align:center;font-family:var(--serif);font-style:italic;font-size:14px;color:var(--muted);margin-top:8px}
-.letter{background:#fff;padding:clamp(24px,6vw,52px);border:1px solid var(--line);margin-top:32px;box-shadow:0 12px 40px #4c473b08}
-.letter p{margin:0 0 18px}
-.letter h3{margin-top:30px}
-.little-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:28px}
-.little{background:#fff;border:1px solid var(--line);padding:14px 16px;font-family:var(--serif);font-size:15px}
-.little b{color:#b1a397;font-weight:400;margin-right:8px}
-.closing{background:#eeece7;text-align:center;padding:70px 25px;border-radius:3px;margin-top:30px}
-footer{text-align:center;padding:36px 16px;color:var(--muted);font-family:var(--serif);font-style:italic}
-.music{position:fixed;right:16px;bottom:16px;z-index:5;background:#fff;border:1px solid var(--line);border-radius:99px;padding:10px 15px;color:var(--ink);font-size:12px;box-shadow:0 4px 20px #0000000d;cursor:pointer}
-.fade{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
-.fade.show{opacity:1;transform:none}
-@media(max-width:520px){section{padding:64px 0}.gallery{gap:8px}.little-list{grid-template-columns:1fr 1fr}.letter{padding:24px 20px}}
+body{
+ margin:0;background:linear-gradient(135deg,#ffe3ec,#fff5f5);
+ color:#704452;font-family:Georgia,serif;
+}
+#awal{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;text-align:center;padding:20px;
+}
+h1{color:#b44d70}
+.envelope{
+ width:260px;height:170px;background:#e99ab5;
+ margin:35px auto;position:relative;
+ cursor:pointer;border-radius:8px;
+ box-shadow:0 12px 30px #bd668655;
+}
+.envelope:before{
+ content:"";position:absolute;inset:0;
+ background:#f5bfd0;
+ clip-path:polygon(0 0,50% 60%,100% 0);
+}
+.envelope:after{
+ content:"♥";position:absolute;top:65%;left:50%;
+ transform:translate(-50%,-50%);
+ color:white;font-size:35px;
+}
+#surat{display:none;padding:35px 16px}
+.kertas{
+ max-width:700px;margin:auto;background:#fffdfd;
+ padding:30px 25px;border-radius:20px;
+ box-shadow:0 10px 35px #c77b9133;
+}
+h2{text-align:center;color:#b44d70}
+p{font-size:16px;line-height:1.9}
+.foto{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:12px;margin:25px 0;
+}
+.foto img{
+ width:100%;height:240px;object-fit:cover;
+ border-radius:14px;
+}
+.penutup{text-align:center;color:#b44d70;margin-top:30px}
+button{
+ background:#d87999;color:white;border:0;
+ padding:13px 25px;border-radius:30px;
+ cursor:pointer;font-size:15px;
+}
+.heart{
+ position:fixed;bottom:-20px;
+ animation:naik 7s linear infinite;
+ opacity:.5;pointer-events:none;
+}
+@keyframes naik{
+ to{transform:translateY(-110vh);opacity:0}
+}
+@media(max-width:450px){
+ .foto img{height:180px}
+ .kertas{padding:25px 19px}
+}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="hero-inner fade show">
-    <div class="heart">♡</div>
-    <div class="eyebrow">A little something, made for you</div>
-    <h1>A Little Place<br>for You</h1>
-    <p>Untuk seseorang yang mungkin jauh dari pandanganku, tapi selalu punya tempat dekat di hatiku.</p>
-    <button class="btn" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Open this little world ↓</button>
-    <p class="note" style="margin-top:34px;font-size:13px">Take your time. This is for you.</p>
-  </div>
-</header>
 
-<main>
+<section id="awal">
+<div>
+<p>♡ A LITTLE SURPRISE FOR YOU ♡</p>
+<h1>For My Special Person ❤️</h1>
+<p>Ada surat kecil untuk kamu...</p>
+<div class="envelope" onclick="buka()"></div>
+<p>Sentuh amplopnya untuk membuka surat 💌</p>
+</div>
+</section>
 
-<div class="gallery">
-  <div>
-    <div class="photo">
-      <img src="images/foto1.jpg" alt="Our memory">
-    </div>
-    <div class="caption">one of my favorite days</div>
-  </div>
+<section id="surat">
+<div class="kertas">
+<h2>HAPPY BIRTHDAY SAYANG!! ❤️🥳🎂</h2>
 
-  <div>
-    <div class="photo">
-      <img src="images/foto2.jpg" alt="Our memory">
-    </div>
-    <div class="caption">a moment to remember</div>
-  </div>
+<p>Selamat bertambah usia yaa, sayang. Aku berharap di umur kamu sekarang ini, semoga semua hal baik selalu datang menghampiri kamu. Semoga kamu selalu diberikan kesehatan, umur panjang, kebahagiaan, rezeki yang berlimpah, dan segala sesuatu yang selama ini kamu inginkan bisa segera terwujud.</p>
+
+<p>Sayang, aku mau bilang makasih karena udah hadir di hidup aku. Aku nggak pernah nyangka kalau bakal kenal sama kamu. Setelah beberapa bulan aku kenal sama kamu banyak banget hal yang berubah di hidup aku. Makasih karena udah sabar ngajarin aku jadi orang yang lebih baik walaupun aku susah dibilangin yaa, tapi kamu tetap bertahan dengan segala berantemnya kita.</p>
+
+<p>Aku sebagai pasangan emang jauh dari kata sempurna, masih banyak kesalahan dan kekurangan, apalagi sikap-sikap aku yang sadar atau tanpa sadar aku lakuin yang bikin kamu kesel. Tapi aku bersyukur banget punya kamu dan dipertemukan sama kamu.</p>
+
+<p>Di umur kamu yang sekarang, aku berharap kamu bisa menjadi pribadi yang semakin kuat, semakin dewasa, dan semakin hebat dalam menghadapi apa pun. Kalau ada masalah, jangan merasa ngadepin semuanya sendirian. Aku pengen kamu tahu kalau kamu punya aku yang selalu mau dengerin cerita-cerita kamu, menemani kamu, dan mendukung kamu apa pun itu.</p>
+
+<p>Aku juga berharap semoga semua perjuangan kamu selama ini nggak pernah sia-sia. Semoga jalan yang akan kamu tempuh ke depannya dipermudah dan dilancarkan. Aku mau jadi salah satu orang yang terus bisa ikut di setiap proses dan pencapaian di hidup kamu.</p>
+
+<div class="foto">
+<img src="foto1.jpg" alt="Foto kita pertama">
+<img src="foto2.jpg" alt="Foto kita kedua">
 </div>
 
-<section id="letter">
-  <div class="wrap fade">
-    <div class="eyebrow">Chapter 02</div>
-    <h2>Happy Birthday Sayang ♡</h2>
-    <article class="letter">
-      <p>Hi </p>
-      <p>Aku sebenarnya bingung harus mulai dari mana ya kayak yang kamu tau aku ga pernah begini, tapi karena ini hari spesial buat kamu jadi kali ini aku pengen bikinin ini buat kamu.</p>
-      <p>Mulai dari mana ya ku bersyukur pernah mengenal kamu dan punya kesempatan untuk menjadi bagian dari hidup kamu. Terima kasih untuk setiap percakapan, tawa, perhatian kecil, dan waktu yang pernah kamu luangkan. Mungkin beberapa hal terlihat sederhana, tapi buat aku semuanya punya arti.</p>
+<p>Aku nggak tahu bakal ada berapa banyak ulang tahun lagi yang bisa kita rayain nantinya, tapi kalau boleh berharap, aku pengen masih jadi orang yang bisa ngucapin selamat ulang tahun ke kamu di setiap tahunnya. Aku pengen bisa selalu nemenin kamu di hari-hari kamu pas lagi berhasil ataupun di hari-hari yang nggak mudah juga.</p>
 
-      <h3>About us</h3>
-      <p>Lucu ya, bagaimana dua orang yang berada di tempat berbeda bisa saling mengenal, saling bercerita, saling menunggu kabar, dan perlahan menjadi bagian penting dalam kehidupan satu sama lain.</p>
-      <p>Kita mungkin tidak selalu bisa bertemu kapan pun kita mau. Ada hari ketika aku ingin menceritakan sesuatu secara langsung, melihat ekspresi kamu saat tertawa, menggenggam tangan kamu, atau hanya duduk berdua tanpa harus memikirkan jarak dan waktu.</p>
-      <p>Sometimes, I wish distance was just a word, not something we have to go through.</p>
+<p>Sekali lagi, selamat ulang tahun sayang. Tetap jadi orang yang aku sayang ya, dan jangan capek ngadepin aku. Kamu orang yang berharga banget di hidup aku. Semoga semesta selalu berpihak sama kamu, semoga langkah kamu selalu dipenuhi hal-hal baik, dan semoga kebahagiaan selalu menemukan jalan untuk datang ke kehidupan kamu.</p>
 
-      <h3>Things I want you to know</h3>
-      <p>Aku mungkin bukan orang yang selalu pandai menunjukkan perasaan. Aku masih belajar memahami, mendengarkan, menghargai, dan menyampaikan apa yang sebenarnya aku rasakan dengan lebih baik.</p>
-      <p>Aku tidak ingin hanya menjadi seseorang yang mengatakan sayang, tetapi juga seseorang yang bisa menunjukkan rasa sayang itu lewat sikap dan tindakan. Aku tahu hubungan bukan tentang kata-kata saja. Hubungan juga tentang usaha, kejujuran, rasa aman, dan kemauan untuk terus belajar satu sama lain.</p>
-      <p>I hope I can be someone who makes your heart feel at home.</p>
-
-      <h3>My little wishes for you</h3>
-      <p>Aku harap kamu selalu sehat, bahkan di hari-hari ketika kamu terlalu sibuk sampai lupa menjaga diri sendiri. Aku harap kamu mendapatkan istirahat yang cukup setelah hari yang melelahkan. Aku harap semua hal yang sedang kamu perjuangkan satu per satu menemukan jalannya.</p>
-      <p>Jangan terlalu keras terhadap diri sendiri ketika sesuatu tidak berjalan sesuai rencana. Kamu tidak harus selalu kuat setiap saat. I hope life gives you many reasons to smile, and I hope you never forget how much you matter.</p>
-
-      <h3>Until we meet again</h3>
-      <p>Satu hal yang paling tidak kusukai dari jarak adalah kita tidak bisa dengan mudah mengubah rasa rindu menjadi sebuah pertemuan. Ada begitu banyak hal sederhana yang ingin aku lakukan bersama kamu: mencoba tempat baru, makan di meja yang sama, mengambil lebih banyak foto, dan menghabiskan waktu tanpa takut waktu berjalan terlalu cepat.</p>
-      <p>Semoga akan ada hari ketika kita tidak lagi harus menghitung berapa lama sampai bisa bertemu. Semoga kata “I miss you” bisa digantikan dengan pelukan yang nyata.</p>
-      <p>Until that day comes, please take care of yourself.</p>
-
-      <h3>One last thing</h3>
-      <p>Thank you for being part of my story. Aku gatau gimanan nanti kita ke depannya, tapi aku berharap kita selalu punya alasan untuk saling menghargai dan tidak menganggap kehadiran satu sama lain sebagai sesuatu yang biasa.</p>
-      <p>Kalau suatu hari jarak terasa lebih jauh dari biasanya, semoga kamu ingat bahwa ada seseorang yang selalu berharap kamu baik-baik saja.</p>
-      <p>And that someone is me.</p>
-      <p>I hope your dreams come true. I hope your days are kind. And I hope you always know that you are special.</p>
-      <p class="note">With all my love,<br>Your favorite person ♡</p>
-    </article>
-  </div>
+<div class="penutup">
+<h2>HAPPY BIRTHDAY ONCE AGAIN ❤️🫂💐</h2>
+<p>Forever grateful to have you. ❤️</p>
+<p>With love, always.</p>
+</div>
+</div>
 </section>
 
-<section id="little-things">
-  <div class="wrap fade">
-    <div class="eyebrow">Chapter 03</div>
-    <h2>Little Things I Love</h2>
-    <p class="intro">Bukan hanya hal-hal besar. Kadang justru detail kecil tentang kamu yang paling aku ingat.</p>
-    <div class="little-list">
-      <div class="little"><b>01</b> Cara kamu tertawa.</div>
-      <div class="little"><b>02</b> Cerita random dari harimu.</div>
-      <div class="little"><b>03</b> Perhatian kecilmu.</div>
-      <div class="little"><b>04</b> Suara kamu saat bercerita.</div>
-      <div class="little"><b>05</b> Cara kamu berusaha.</div>
-      <div class="little"><b>06</b> Momen sederhana bersama kamu.</div>
-      <div class="little"><b>07</b> Saat kamu mengingat hal kecil.</div>
-      <div class="little"><b>08</b> Menjadi diri kamu sendiri.</div>
-      <div class="little"><b>09</b> Semua kenangan kita.</div>
-      <div class="little"><b>10</b> Just being you.</div>
-    </div>
-    <p class="center note" style="margin-top:22px;font-size:13px">Tambahkan sebanyak yang kamu mau. Yang paling berarti adalah hal-hal yang benar-benar khas dari dia.</p>
-  </div>
-</section>
-
-<section id="until">
-  <div class="wrap fade">
-    <div class="eyebrow">Chapter 04</div>
-    <h2>Until We Meet Again</h2>
-    <div class="closing">
-      <div class="heart">♡</div>
-      <h3>One day, no more distance.</h3>
-      <p>Akan ada hari untuk semua cerita yang belum sempat kita bagi, semua tempat yang ingin kita datangi, dan semua pelukan yang masih tertunda.</p>
-      <p class="note">Until then, you are loved. Always.</p>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  Made with love, just for you ♡<br>
-  <span style="font:10px Arial;letter-spacing:2px">A LITTLE PLACE FOR YOU</span>
-</footer>
-
-  }
-});
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('show');
-      observer.unobserve(entry.target);
-    }
-  });
-}, {threshold: 0.12});
-document.querySelectorAll('.fade:not(.show)').forEach(el => observer.observe(el));
+<script>
+function buka(){
+ document.getElementById("awal").style.display="none";
+ document.getElementById("surat").style.display="block";
+ window.scrollTo(0,0);
+}
+for(let i=0;i<15;i++){
+ let h=document.createElement("div");
+ h.className="heart";h.innerHTML="❤️";
+ h.style.left=Math.random()*100+"%";
+ h.style.animationDelay=Math.random()*7+"s";
+ document.body.appendChild(h);
+}
 </script>
 </body>
 </html>
