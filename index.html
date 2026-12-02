@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f5f4f1">
-<title>A Little Place for You ♡</title>
+<title>Birthday Letter ♡</title>
 <style>
 :root{
   --paper:#f5f4f1; --white:#fff; --ink:#454541; --muted:#898982;
@@ -83,12 +83,11 @@ footer{text-align:center;padding:36px 16px;color:var(--muted);font-family:var(--
 <section id="letter">
   <div class="wrap fade">
     <div class="eyebrow">Chapter 02</div>
-    <h2>A Letter for You</h2>
-    <p class="center note">There are things I don't always know how to say.</p>
+    <h2>Happy Birthday Sayang ♡</h2>
     <article class="letter">
-      <p>Hi, you. ♡</p>
-      <p>Aku sebenarnya bingung harus mulai dari mana, karena rasanya ada banyak sekali hal yang ingin aku sampaikan. Ada perasaan yang terkadang sulit dijelaskan lewat percakapan sehari-hari, jadi kali ini aku ingin menuliskannya untuk kamu.</p>
-      <p>Aku bersyukur pernah mengenal kamu dan punya kesempatan untuk menjadi bagian dari hidup kamu. Terima kasih untuk setiap percakapan, tawa, perhatian kecil, dan waktu yang pernah kamu luangkan. Mungkin beberapa hal terlihat sederhana, tapi buat aku semuanya punya arti.</p>
+      <p>Hi </p>
+      <p>Aku sebenarnya bingung harus mulai dari mana ya kayak yang kamu tau aku ga pernah begini, tapi karena ini hari spesial buat kamu jadi kali ini aku pengen bikinin ini buat kamu.</p>
+      <p>Mulai dari mana ya ku bersyukur pernah mengenal kamu dan punya kesempatan untuk menjadi bagian dari hidup kamu. Terima kasih untuk setiap percakapan, tawa, perhatian kecil, dan waktu yang pernah kamu luangkan. Mungkin beberapa hal terlihat sederhana, tapi buat aku semuanya punya arti.</p>
 
       <h3>About us</h3>
       <p>Lucu ya, bagaimana dua orang yang berada di tempat berbeda bisa saling mengenal, saling bercerita, saling menunggu kabar, dan perlahan menjadi bagian penting dalam kehidupan satu sama lain.</p>
@@ -110,7 +109,7 @@ footer{text-align:center;padding:36px 16px;color:var(--muted);font-family:var(--
       <p>Until that day comes, please take care of yourself.</p>
 
       <h3>One last thing</h3>
-      <p>Thank you for being part of my story. Aku tidak tahu persis bagaimana perjalanan kita ke depannya, tapi aku berharap kita selalu punya alasan untuk saling menghargai dan tidak menganggap kehadiran satu sama lain sebagai sesuatu yang biasa.</p>
+      <p>Thank you for being part of my story. Aku gatau gimanan nanti kita ke depannya, tapi aku berharap kita selalu punya alasan untuk saling menghargai dan tidak menganggap kehadiran satu sama lain sebagai sesuatu yang biasa.</p>
       <p>Kalau suatu hari jarak terasa lebih jauh dari biasanya, semoga kamu ingat bahwa ada seseorang yang selalu berharap kamu baik-baik saja.</p>
       <p>And that someone is me.</p>
       <p>I hope your dreams come true. I hope your days are kind. And I hope you always know that you are special.</p>
@@ -159,21 +158,6 @@ footer{text-align:center;padding:36px 16px;color:var(--muted);font-family:var(--
   <span style="font:10px Arial;letter-spacing:2px">A LITTLE PLACE FOR YOU</span>
 </footer>
 
-<!-- Musik opsional: unggah lagu milikmu yang boleh digunakan ke folder music, lalu ganti nama file di bawah. -->
-<audio id="bgMusic" loop>
-  <source src="music/your-song.mp3" type="audio/mpeg">
-</audio>
-<button class="music" id="musicBtn" type="button">♫ Play music</button>
-
-<script>
-const music = document.getElementById('bgMusic');
-const musicBtn = document.getElementById('musicBtn');
-musicBtn.addEventListener('click', async () => {
-  if (music.paused) {
-    try { await music.play(); musicBtn.textContent = '♫ Pause music'; }
-    catch (e) { musicBtn.textContent = '♫ Add your song first'; }
-  } else {
-    music.pause(); musicBtn.textContent = '♫ Play music';
   }
 });
 const observer = new IntersectionObserver(entries => {
